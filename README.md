@@ -1,4 +1,3 @@
-PAKO.RMX — descargas
 <p align="center">
   <a href="https://pako-rmx.vercel.app"><img src="https://pako-rmx.vercel.app/og.png" alt="PAKO.RMX (PKO RMX) ‚Äî descarga gratis" width="720"></a>
 </p>
@@ -38,6 +37,14 @@ Gratis, sin registro y sin anuncios. **Se actualiza sola**: cuando sale una vers
 1. Abre el `.dmg` y arrastra **PAKO.RMX** a **Aplicaciones**.
 2. La primera vez macOS avisa, porque la app no est√° en la App Store: intenta abrirla, ve a *Ajustes del Sistema ‚Üí Privacidad y seguridad* y pulsa **Abrir igualmente** (en macOS 12‚Äì14: clic derecho ‚Üí **Abrir**). Solo una vez.
 
+**Mac sin avisos (Terminal)** ‚Äî alternativa al `.dmg` con la que macOS no muestra el aviso de ‚ÄúNo se ha abierto‚Äù. Abre la Terminal y pega:
+
+```sh
+curl -fsSL https://pako-rmx.vercel.app/install.sh | sh
+```
+
+Descarga la √∫ltima versi√≥n desde este repositorio, la deja en Aplicaciones y la abre ([ver el script](https://pako-rmx.vercel.app/install.sh)).
+
 **Windows**
 1. Abre el `.exe`. Se instala en unos segundos y crea un acceso en el escritorio.
 2. Si aparece *‚ÄúWindows protegi√≥ su PC‚Äù*, pulsa **M√°s informaci√≥n ‚Üí Ejecutar de todas formas**. Solo una vez.
@@ -73,6 +80,8 @@ El an√°lisis de audio usa [essentia.js](https://github.com/MTG/essentia.js) (
 **PAKO.RMX** (also **PKO RMX** / **Pako Remix**) is a free remix app for **Mac, Windows and Linux**. Download tracks to your folder, see their **BPM, key and Camelot**, find the tracks that **mix together** and drag them straight into **FL Studio**.
 
 **Download:** go to **[pako-rmx.vercel.app](https://pako-rmx.vercel.app)** (it picks the right installer for you) or use the direct links in the table above. Free, no sign-up, no ads, and it **updates itself**.
+
+**Mac without warnings:** paste `curl -fsSL https://pako-rmx.vercel.app/install.sh | sh` in Terminal.
 
 **First launch:** macOS shows a warning because the app isn‚Äôt on the App Store ‚Äî open *System Settings ‚Üí Privacy & Security* and click **Open Anyway**. On Windows, click **More info ‚Üí Run anyway**. Only the first time.
 
